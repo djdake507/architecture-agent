@@ -256,7 +256,7 @@ export class KnowledgeBase {
   }
 
   recordArchitecture(projectId, version, summary, approved = false) {
-    const { v4: uuidv4 } = await import("uuid");
+    const { v4: uuidv4 } = wait import("uuid");
     const archId = uuidv4();
 
     const stmt = this.db.prepare(`
